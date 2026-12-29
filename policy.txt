@@ -1,0 +1,13 @@
+SUNNY MAPLE HOSPITAL - VISITOR POLICY
+(Made-up policy for software testing)
+
+1. General visiting hours are 10:00 AM to 8:00 PM every day.
+2. ICU visiting hours are 2:00 PM to 4:00 PM every day.
+3. Each patient can have 2 visitors at a time. ICU patients can have 1.
+4. Visitors under 12 must be with an adult. They are not allowed in the ICU.
+5. All visitors must show a photo ID and wear a visitor badge.
+6. Visitors with a fever or cough must not enter.
+7. Flowers are allowed in general rooms but not in the ICU.
+8. One adult may stay overnight with a patient under 18.
+9. Pets are not allowed in the hospital, except for service animals.
+10. Visitors may not enter the hospital after 8:00 PM.
