@@ -1,5 +1,6 @@
 from pathlib import Path
 from google import genai
+from google.genai import types
 
 POLICY = (Path(__file__).parent / "policy.txt").read_text(encoding="utf-8")
 
@@ -19,7 +20,12 @@ VISITOR POLICY:
 
 
 def ask(question):
-    client = genai.Client()
+    client = genai.Client(
+        http_options=types.HttpOptions(
+            timeout=60000,
+            retry_options=types.HttpRetryOptions(attempts=1),
+        )
+    )
     interaction = client.interactions.create(
         model="gemini-3.6-flash",
         system_instruction=SYSTEM_INSTRUCTION,
