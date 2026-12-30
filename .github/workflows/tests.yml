@@ -22,4 +22,4 @@ jobs:
       - name: Run the tests
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-        run: python -m pytest -v --tb=line -W ignore --reruns 2 --reruns-delay 60 --only-rerun "UNAVAILABLE|RESOURCE_EXHAUSTED"
+        run: python -m pytest -v --tb=line -W ignore --reruns 2 --reruns-delay 60 --only-rerun "UNAVAILABLE|RESOURCE_EXHAUSTED|high demand|per minute|timed out"
